@@ -3,9 +3,6 @@
 2. Registrarla in MonsterRegistry: register("bat", MON_Bat.class, MON_Bat::new);
 3. Usare il nome "bat" nelle posizioni di spawn.
 
-## Cambiare dove nascono i mostri
-Implementare SpawnSource (per esempio zone casuali o lettura da file) e passarla ad AssetSetter in GamePanel.setUpGame().
-
 ## Aggiungere un NPC
 Estendere NPC con nome, velocità, frasi e sprite, come NPC_OldMan, e posizionarlo in SssetSetter.
 
