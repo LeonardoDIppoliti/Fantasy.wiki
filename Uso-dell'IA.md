@@ -1,0 +1,1 @@
+Durante lo sviluppo del progetto è stato usato claude come assistente per la revisione del progetto inerente alla applicazione dei principi solid e clean code e per alcune proposte di refactioring  
