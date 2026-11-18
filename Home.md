@@ -13,7 +13,6 @@
 * [[Interfaccia Grafica](https://github.com/LeonardoDIppoliti/Fantasy/wiki/Interfaccia-Grafica)]
 * [[Estendibilità](https://github.com/LeonardoDIppoliti/Fantasy/wiki/)]
 * [[Uso dell'IA](https://github.com/LeonardoDIppoliti/Fantasy/wiki/Uso-dell'IA)]
-* [[Miglioramenti Futuri](https://github.com/LeonardoDIppoliti/Fantasy/wiki/Miglioramenti-Futuri)]
 * [[Strumenti e Metodologie](https://github.com/LeonardoDIppoliti/Fantasy/wiki/Strumenti-e-Metodologie)]
 
 ##Avvio rapido
