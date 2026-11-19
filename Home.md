@@ -15,7 +15,7 @@
 * [[Uso dell'IA](https://github.com/LeonardoDIppoliti/Fantasy/wiki/Uso-dell'IA)]
 * [[Strumenti e Metodologie](https://github.com/LeonardoDIppoliti/Fantasy/wiki/Strumenti-e-Metodologie)]
 
-##Avvio rapido
+## Avvio rapido
 ```
 git clone https://github.com/LeonardoDIppoliti/Fantasy.git
 ./gradlew build run
