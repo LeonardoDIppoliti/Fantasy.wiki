@@ -18,9 +18,11 @@
 ## Avvio rapido
 ```
 git clone https://github.com/LeonardoDIppoliti/Fantasy.git
+cd Famtasy
+```
+```
 ./gradlew build run
 ```
-
 **Comandi di gioco**
 |Tasto|Azione|
 |---|---|
